@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived (December 2026).**
+> It has not been actively developed for several years and I no longer use or maintain it.
+> The code stays available for reference; feel free to fork it if you want to continue the work.
+
 # sico - A Sitemap comparison tool
 
 A Sitemap Comparison that helps you to not fuck up your website migration.
